@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="252" viewBox="0 0 1000 252" role="img" aria-labelledby="title desc">
+  <title id="title">Zhaoqi Duan · @Zachary-Duan</title>
+  <desc id="desc">Robot learning and dexterous manipulation. A robotic arm reaches for an orange cube.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".4">
+      <stop stop-color="#0b1726"/><stop offset="1" stop-color="#133245"/>
+    </linearGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle r="1" cx="5" cy="5" fill="#83c6ce" opacity=".2"/>
+    </pattern>
+    <pattern id="floor" width="80" height="32" patternUnits="userSpaceOnUse">
+      <path d="M0 16 40 0 80 16 40 32Z" fill="none" stroke="#72c9be" opacity=".23"/>
+    </pattern>
+    <g id="joint">
+      <circle r="24" fill="#1c394e" stroke="#081724" stroke-width="4"/>
+      <circle r="17" fill="#ace0e2"/>
+      <circle r="12" fill="#2b5369"/>
+      <circle r="6" fill="#61ebcf"/>
+    </g>
+  </defs>
+  <rect width="1000" height="252" rx="16" fill="url(#bg)"/>
+  <path fill="url(#dots)" d="M490 0H984Q1000 0 1000 16V176H490Z"/>
+  <path fill="url(#floor)" d="M460 252 720 148H1000V236Q1000 252 984 252Z"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <path d="M50 55h30" stroke="#61ebcf" stroke-width="4"/>
+    <text x="92" y="62" fill="#78efd6" font-size="20" font-family="monospace">@Zachary-Duan</text>
+    <text x="46" y="139" font-size="70" font-weight="700" letter-spacing="-2.8" fill="#f3f8fc">Zhaoqi Duan</text>
+    <text x="50" y="191" font-size="24" fill="#c0d6e5">Robot learning &amp; dexterous manipulation</text>
+  </g>
+  <g fill="none" stroke="#65ddc7">
+    <path d="M560 191 Q550 91 649 84 T822 155" stroke-dasharray="5 7" opacity=".55"/>
+    <path d="M548 190h24m-12-12v24M735 32h14m-7-7v14M934 70h18m-9-9v18" opacity=".65" stroke-width="2"/>
+    <ellipse cx="651" cy="209" rx="52" ry="16" stroke-dasharray="4 5" opacity=".6"/>
+  </g>
+  <!-- Rotary base and two links -->
+  <ellipse cx="871" cy="214" rx="89" ry="19" fill="#04111d" opacity=".55"/>
+  <path d="M811 196v13a60 14 0 0 0 120 0v-13" fill="#64899e" stroke="#0a1c2b" stroke-width="3"/>
+  <ellipse cx="871" cy="196" rx="60" ry="14" fill="#cbe4ef"/>
+  <path d="M831 195l8-38h64l8 38a40 9 0 0 1-80 0" fill="#87afc4"/>
+  <path d="M843 193l5-32h33l2 37q-28 1-40-5" fill="#e8f4fb"/>
+  <path d="M833 186q37 12 76 0" fill="none" stroke="#1f4256" stroke-width="7"/>
+  <g fill="none" stroke-linecap="round">
+    <path d="M897 152Q914 116 877 88L812 39Q780 16 739 36L655 82" stroke="#0a1927" stroke-width="7"/>
+    <path d="M870 153L788 58" stroke="#091c2a" stroke-width="54"/>
+    <path d="M870 153L788 58" stroke="#83aec2" stroke-width="47"/>
+    <path d="M876 147L794 52" stroke="#e5f4fb" stroke-width="30"/>
+    <path d="M862 124L825 81" stroke="#4c7c90" stroke-width="6"/>
+    <path d="M788 58L651 109" stroke="#0a1b2c" stroke-width="40"/>
+    <path d="M788 58L651 109" stroke="#84b2c7" stroke-width="34"/>
+    <path d="M786 53L649 104" stroke="#e5f4fb" stroke-width="22"/>
+    <path d="M744 69L692 88" stroke="#34647c" stroke-width="5"/>
+  </g>
+  <use href="#joint" transform="translate(871 153) scale(1.35)"/>
+  <use href="#joint" transform="translate(788 58) scale(1.12)"/>
+  <!-- End effector and target -->
+  <rect x="638" y="112" width="26" height="29" fill="#8bb8c9"/>
+  <rect x="621" y="133" width="60" height="16" rx="5" fill="#d6ecf5" stroke="#081b2b" stroke-width="3"/>
+  <use href="#joint" transform="translate(651 107) scale(.78)"/>
+  <path d="M629 148l-15 14 6 20m53-34 15 14-6 20" fill="none" stroke="#90c6da" stroke-width="9" stroke-linejoin="round"/>
+  <path d="M626 177v11h-8l-3-11m61 0v11h8l3-11" fill="#66efd2"/>
+  <path d="M651 166l22 9v31l-22 9-22-9v-31Z" fill="#ff9754"/>
+  <path d="M651 184l22-9v31l-22 9Z" fill="#dc5e30"/>
+  <path d="M651 166l22 9-22 9-22-9Z" fill="#ffd09a"/>
+</svg>
